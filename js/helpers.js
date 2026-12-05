@@ -1,3 +1,18 @@
+// function get discount rate 
+function getDiscountRate(tier){
+   
+    switch(tier){
+        case "gold":
+            return 0.10           
+        case "silver":
+            return 0.05
+        case "bronze":
+            return 0
+        default:
+            return 0;
+
+    }
+}
 // stock label function
 function stockLabel(stock){
     if(typeof stock !== "number"|| !Number.isFinite(stock)){
