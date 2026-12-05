@@ -1,7 +1,7 @@
 // function get discount rate 
 function getDiscountRate(tier){
    
-    switch(tier){
+    switch(tier.toLowerCase()){
         case "gold":
             return 0.10           
         case "silver":
@@ -13,6 +13,7 @@ function getDiscountRate(tier){
 
     }
 }
+
 // stock label function
 function stockLabel(stock){
     if(typeof stock !== "number"|| !Number.isFinite(stock)){
