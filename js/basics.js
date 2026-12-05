@@ -55,3 +55,13 @@ function explainComparisons(){
     console.log(3 > 2 > 1);          // ? returns false because comparison operators evaluate from left to right and convert the first boolean result ( true or false ) into a number (1 or 0) for the second comparison
     }
     explainComparisons()
+
+// Hoisting demo 
+console.log(greet()) // returns Greetings because function declaration is fully hoisted
+function greet(){
+    return ("Greetings")
+}
+console.log(welcome()) // javascript throws a reference error : cannot access 'welcome' before initialization 
+const welcome = function(){
+    return ("Welcome!!")
+}
