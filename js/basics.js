@@ -28,3 +28,16 @@ console.log(toNumber(""));
 console.log(toNumber(null));
 console.log(toNumber("abc"));
 console.log(toNumber(true));
+
+// A function that checks if an array is empty,
+function isEmpty(value){
+   return(value === "" ||
+      value === null ||
+      value === undefined ||
+      value === 0 ||
+      Number.isNaN(value) ||
+      (Array.isArray(value)&& value.length===0)
+
+   )
+}
+
