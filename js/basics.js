@@ -41,3 +41,17 @@ function isEmpty(value){
    )
 }
 
+// explain comparisons 
+function explainComparisons(){
+    console.log(0 == "");            // ? returns true because the double equals triggers type coercion , converting the empty string into a number
+    console.log(0 === "");           // ? returns false because of dtrict equality  which checks both value and type
+    console.log(null == undefined);  // ? returns true because of loose equality (==) stating that null and undefined are equal
+    console.log(null === undefined); // ? returns false because of strict equality , they have different types 
+    console.log("5" * "2");          // ? return 10  , javascript converts both "5" and "2" into numbers
+    console.log("5" + 2);            // ? returns "52" in this case "+" operator performs concatenation because atleast one side is a string
+    console.log(typeof null);        // ? null is an object which is a legacy bug of javascript 
+    console.log(NaN == NaN);         // ? returns false because under the IEEE 754 floating-point standard, NaN is defined as never equal to anything including itself.
+    console.log(1 < 2 < 3);          // ? returns true because comparison operators evaluate from left to right and convert the first boolean result ( true or false ) into a number (1 or 0) for the second comparison
+    console.log(3 > 2 > 1);          // ? returns false because comparison operators evaluate from left to right and convert the first boolean result ( true or false ) into a number (1 or 0) for the second comparison
+    }
+    explainComparisons()
