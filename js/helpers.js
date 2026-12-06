@@ -98,14 +98,25 @@ function orderTotal(order,list){
 
  }
 //functions and scope
+// format date 
 const formatDate = (dateString) =>{
     const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
     const [year,month,day] = dateString.split("-")
     const monthName = months[Number(month-1)]
     return `${day} ${monthName} ${year}`
 }
-
+// slugify text
 function slugify(text){
     var string = text.toLowerCase().trim().split(" ").join("-")
     return string
 }
+// summing using built-in arguments
+function sumAll(){
+   let sum = 0
+   for(let i = 0 ; i< arguments.length;i++){
+    sum +=arguments[i]
+   }
+   return sum
+
+}
+console.log(sumAll(1,2,3))
