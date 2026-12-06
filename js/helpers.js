@@ -66,3 +66,13 @@ function printNamesExcept(list,category){
     }
     return productName;
 }
+// summing quantities in orders
+function sumQuantities(order){
+    let sum = 0;
+    for(let i = 0;i<order.length;i++){
+        for(let j = 0 ; j<orders[i].items.length;j++){
+            sum +=orders[i].items[j].qty
+        }
+}
+return sum;
+}
