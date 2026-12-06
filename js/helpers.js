@@ -31,16 +31,27 @@ function stockLabel(stock){
     }else{
         return "plenty"
     }
-
 }
 
-// counting stock
+// counting Instock
 function countInStock(list){
     let count = 0;
-    for(var i = 0;i<list.length;i++){
+    for(let i = 0;i<list.length;i++){
         if(list[i].stock>0){
             count++
         }
     }
     return count
+}
+// finding first out of stock
+
+function findFirstOutOfStock(list){
+    for( let i = 0 ; i<list.length;i++){
+        if(list[i].stock === 0 || list[i].stock === null){
+            roduct = list[i]
+            break;
+        }
+        return products;
+        
+    }
 }
