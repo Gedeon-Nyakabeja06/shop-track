@@ -76,3 +76,25 @@ function sumQuantities(order){
 }
 return sum;
 }
+// order total
+function orderTotal(order,list){
+    let total  = 0 
+ for(let i = 0 ; i<order.length;i++){
+    let orderAmount = 0
+
+  for(let j = 0 ; j < order[i].items.length;j++){
+    for(let k = 0 ; k<list.length;k++){
+        if(order[i].items[j].productId === products[k].id){
+            orderAmount += products[k].price * orders[i].items[j].qty;
+            break
+        }
+    }
+
+    }
+    
+    total += orderAmount;
+  }
+  return total;
+
+ }
+
