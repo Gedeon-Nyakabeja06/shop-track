@@ -105,4 +105,7 @@ const formatDate = (dateString) =>{
     return `${day} ${monthName} ${year}`
 }
 
-console.log(formatDate("2026-11-02"))
+function slugify(text){
+    var string = text.toLowerCase().trim().split(" ").join("-")
+    return string
+}
