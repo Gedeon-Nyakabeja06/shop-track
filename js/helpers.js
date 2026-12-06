@@ -1,6 +1,5 @@
 // function get discount rate 
 function getDiscountRate(tier){
-   
     switch(tier.toLowerCase()){
         case "gold":
             return 0.10           
@@ -46,12 +45,24 @@ function countInStock(list){
 // finding first out of stock
 
 function findFirstOutOfStock(list){
+    let product = null;
     for( let i = 0 ; i<list.length;i++){
         if(list[i].stock === 0 || list[i].stock === null){
-            roduct = list[i]
+            product = list[i]
             break;
-        }
-        return products;
-        
+        }        
     }
+    return product;
+}
+
+// printing names
+function printNamesExcept(list,category){
+    let productName = []
+    for(let i = 0;i<list.length;i++){
+        if(list[i].category === category){
+            continue
+        }
+        productName.push(list[i].name)
+    }
+    return productName;
 }
