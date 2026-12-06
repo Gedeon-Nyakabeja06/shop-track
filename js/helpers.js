@@ -31,4 +31,16 @@ function stockLabel(stock){
     }else{
         return "plenty"
     }
+
+}
+
+// counting stock
+function countInStock(list){
+    let count = 0;
+    for(var i = 0;i<list.length;i++){
+        if(list[i].stock>0){
+            count++
+        }
+    }
+    return count
 }
