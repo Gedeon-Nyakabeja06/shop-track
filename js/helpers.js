@@ -142,4 +142,13 @@ function repeat(fn,times){
 repeat(function(i) {
     console.log(i);
 }, 6);
+// return a new array where every element has been passed
+function applyToEach(list,fn){
+    let output = []
+    for (let i = 0; i < list.length;i++){
+       output.push(fn(list[i]))
+    }
+    return output
 
+    
+}
