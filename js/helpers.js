@@ -133,3 +133,13 @@ function sumAll(){
    return sum
 
 }
+// higher order function that calls fn given the number of times
+function repeat(fn,times){
+    for(let i = 0 ; i<times;i++){
+      fn(i)
+    }
+}
+repeat(function(i) {
+    console.log(i);
+}, 6);
+
