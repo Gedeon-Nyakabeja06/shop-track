@@ -98,6 +98,20 @@ function orderTotal(order,list){
 
  }
 //functions and scope
+// format price
+function formatPrice(amount){
+   let str = String(amount)
+   let result = ""  
+   for(let i = 0; i<str.length;i++){
+    result +=str[i]
+   if((str.length-i-1)% 3 === 0 && i !== str.length - 1){
+       result+=","
+  
+    }
+   }
+   return ` RWF ${result}`
+}
+
 // format date 
 const formatDate = (dateString) =>{
     const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
@@ -119,4 +133,3 @@ function sumAll(){
    return sum
 
 }
-console.log(sumAll(1,2,3))
